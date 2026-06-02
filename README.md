@@ -76,8 +76,6 @@ Speech-Emotion-Recognition-main/
 
 ## Learning Purpose
 
-This project was developed for learning and practice purposes. The main goal of this project is to understand how speech emotion recognition can be implemented using deep learning, audio signal processing, backend APIs, and a simple web interface.
-
 Through this project, the following concepts were practiced:
 
 * Audio file processing
@@ -89,10 +87,6 @@ Through this project, the following concepts were practiced:
 * Frontend and backend integration
 * JavaScript Fetch API
 * Browser-based machine learning application interface
-
-## Research Purpose
-
-This project can be useful for real-time emotion-aware applications. Speech emotion recognition can support human-computer interaction, assistive technologies, conversational agents, healthcare monitoring, and intelligent user feedback systems.
 
 ## License
 
